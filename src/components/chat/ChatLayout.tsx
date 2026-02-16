@@ -4,7 +4,7 @@ import ChatBottom from '../common/ChatBottom'
 
 const ChatLayout = () => {
   return (
-    <div>
+    <div className='flex flex-col items-center justify-center'>
         <ChatTopSection />
         <MainChatSection />
         <ChatBottom />

@@ -1,7 +1,9 @@
 
 const ChatBottom = () => {
   return (
-    <div>ChatBottom</div>
+    <div>
+      ChatButtom
+    </div>
   )
 }
 

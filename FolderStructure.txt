@@ -1,0 +1,52 @@
+my-chat-app/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   │
+│   ├── assets/              # Images, icons, fonts
+│   │
+│   ├── components/          # Reusable UI components
+│   │   ├── common/
+│   │   │   ├── Button.jsx
+│   │   │   ├── Input.jsx
+│   │   │   └── Modal.jsx
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── Header.jsx
+│   │   │   └── ChatLayout.jsx
+│   │   │
+│   │   └── chat/
+│   │       ├── ChatBox.jsx
+│   │       ├── MessageBubble.jsx
+│   │       ├── MessageInput.jsx
+│   │       └── UserList.jsx
+│   │
+│   ├── pages/               # Route-based pages
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   └── Chat.jsx
+│   │
+│   ├── hooks/               # Custom hooks
+│   │   └── useAuth.js
+│   │
+│   ├── context/             # Global state (later)
+│   │   ├── AuthContext.jsx
+│   │   └── ChatContext.jsx
+│   │
+│   ├── services/            # API calls (future backend ready)
+│   │   └── api.js
+│   │
+│   ├── utils/               # Helper functions
+│   │   └── formatTime.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── routes.jsx
+│
+├── .env
+├── package.json
+└── README.md
